@@ -1,0 +1,11 @@
+# SDDPNet dependencies (Kaggle T4 environment)
+torch>=2.1
+torchvision>=0.16
+transformers>=4.44          # provides Sam2Model / Sam2Processor (SAM2 integration)
+numpy
+opencv-python
+pillow
+scikit-image               # skeletonize (structural metrics)
+scipy                      # distance transforms, cKDTree, Wilcoxon/Spearman
+pandas
+tqdm
